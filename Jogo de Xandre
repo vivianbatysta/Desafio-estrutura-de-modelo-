@@ -1,0 +1,38 @@
+#include <stdio.h>
+
+int main() {
+
+    // ================== 1️⃣ BISPO (while) ==================
+    // O bispo se move na diagonal. Aqui vamos simular 5 casas para "direita".
+    // Usamos while porque a repetição depende de uma condição.
+    int casasBispo = 0;
+    printf("=== Movimento do Bispo (while) ===\n");
+    while (casasBispo < 5) { // repete enquanto não atingir 5 casas
+        casasBispo++;
+        printf("Bispo moveu para a casa %d na diagonal direita\n", casasBispo);
+    }
+
+    printf("\n"); // quebra de linha para separar os blocos
+
+    // ================== 2️⃣ RAINHA (do-while) ==================
+    // A rainha pode mover-se em qualquer direção. Aqui faremos 8 casas para a "esquerda".
+    // Usamos do-while porque queremos executar pelo menos uma vez antes de verificar a condição.
+    int casasRainha = 0;
+    printf("=== Movimento da Rainha (do-while) ===\n");
+    do {
+        casasRainha++;
+        printf("Rainha moveu para a casa %d para a esquerda\n", casasRainha);
+    } while (casasRainha < 8); // repete até atingir 8 casas
+
+    printf("\n");
+
+    // ================== 3️⃣ TORRE (for) ==================
+    // A torre se move em linha reta. Aqui faremos 5 casas "para frente".
+    // Usamos for porque já sabemos exatamente quantas vezes vamos repetir.
+    printf("=== Movimento da Torre (for) ===\n");
+    for (int i = 1; i <= 5; i++) { // de 1 até 5
+        printf("Torre moveu para a casa %d para frente\n", i);
+    }
+
+    return 0;
+}
